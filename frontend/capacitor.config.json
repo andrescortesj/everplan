@@ -1,0 +1,6 @@
+{
+  "appId": "com.everplan.app",
+  "appName": "Everplan",
+  "webDir": "dist",
+  "server": { "androidScheme": "http", "cleartext": true }
+}
